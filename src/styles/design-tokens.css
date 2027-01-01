@@ -1,0 +1,11 @@
+:root {
+  color-scheme: dark;
+  --paper: #131619;
+  --ink: #f6f3ec;
+  --body: #c2c6ca;
+  --muted: #a0a8af;
+  --accent: #ff9159;
+  --line: 1px solid #34393d;
+  --mono: ui-monospace, monospace;
+  --display: "Space Grotesk Variable", Arial, sans-serif;
+}

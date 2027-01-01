@@ -1,0 +1,63 @@
+{
+  "name": "Mira Vale",
+  "mark": "M.",
+  "role": "Platform engineer",
+  "intro": "I build infrastructure for weather stations. When a sensor goes offline in a storm, my job is to make sure the readings still reach forecasters once the connection returns.",
+  "availability": "Open to infrastructure and reliability roles",
+  "about": "I started out repairing rain gauges. These days I split my time between telemetry pipelines and the people who maintain them.",
+  "contact": "Working with unreliable networks? I’d love to hear what you’re building.",
+  "email": "mira@example.com",
+  "links": [{ "label": "Field notes", "url": "https://example.com/notes" }],
+  "route": [
+    { "label": "Oslo", "longitude": 10.75, "latitude": 59.9 },
+    { "label": "Nairobi", "longitude": 36.82, "latitude": -1.3 }
+  ],
+  "projects": [
+    {
+      "id": "backfill",
+      "name": "Recovering missing rainfall readings",
+      "role": "Platform engineer",
+      "dates": "2025",
+      "summary": "After a storm, dozens of stations would reconnect at once. I split the backlog by station so one slow connection couldn’t delay the entire region.",
+      "comparison": "Four stations syncing after an outage",
+      "flow": ["Station log", "Worker pool", "Forecast archive"],
+      "decision": "Readings must stay in order within each station. Different stations can sync independently.",
+      "detail": "Each worker checkpoints its last accepted sequence number. Retries use the same station and sequence key.",
+      "simulation": "Parallel processing"
+    },
+    {
+      "id": "forecast",
+      "name": "Keeping maps online during storm alerts",
+      "role": "Site reliability engineer",
+      "dates": "2024",
+      "summary": "I moved map rendering out of the request path. During a traffic spike, every reader can use the same set of tiles.",
+      "flow": ["Forecast grid", "Tile renderer", "Edge cache"],
+      "detail": "The renderer publishes a new map manifest only after all tiles are available. If a render fails, the last complete map stays online with its timestamp.",
+      "simulation": "Cache and failover"
+    }
+  ],
+  "career": [
+    {
+      "dates": "2023",
+      "description": "Maintained remote instruments at Northwind Observatory."
+    },
+    {
+      "dates": "Since 2024",
+      "description": "Joined the platform team to improve data delivery.",
+      "anchor": "backfill",
+      "label": "Station sync ↑"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Infrastructure",
+      "skills": ["Terraform", "Linux", "Kubernetes"]
+    },
+    { "title": "Telemetry", "skills": ["Go", "PostgreSQL", "OpenTelemetry"] }
+  ],
+  "education": {
+    "degree": "Environmental engineering",
+    "school": "Northwind Institute"
+  },
+  "languages": [{ "name": "English", "level": "Fluent" }]
+}
