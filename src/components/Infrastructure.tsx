@@ -1,3 +1,4 @@
+/** @jsxRuntime automatic */
 const layers = [
   ["Gateway", "Routes incoming requests to the application."],
   ["Compute", "Runs application code and background jobs."],

@@ -1,3 +1,4 @@
+/** @jsxRuntime automatic */
 import Simulation from "./Simulation.tsx";
 import type { Profile } from "../schema";
 export default function Work({ projects }: Pick<Profile, "projects">) {

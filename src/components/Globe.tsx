@@ -1,3 +1,4 @@
+/** @jsxRuntime automatic */
 import type { Profile } from "../schema";
 export default function Globe({
   route,

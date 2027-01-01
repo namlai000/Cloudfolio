@@ -1,3 +1,4 @@
+/** @jsxRuntime automatic */
 export default function Simulation() {
   return (
     <aside className="sim" aria-label="Illustrative cloud simulation" hidden>

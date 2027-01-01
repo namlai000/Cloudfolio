@@ -1,3 +1,4 @@
+/** @jsxRuntime automatic */
 import type { Profile } from "./schema";
 import Infrastructure from "./components/Infrastructure.tsx";
 import Work from "./components/Work.tsx";
